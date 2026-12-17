@@ -23,7 +23,7 @@ html.beta-pretut #btnQuit     { top: 607px; }
 .set-pane[data-pane="extra"] .set-go-row:has(#setDiscReset) { display: none !important; }   /* P105: keşif sıfırlama yalnız prototip testi */
 /* Görünüm'de tek kart kalıyor: prototipin iki sütunlu ızgarası (#settingsOv .set-two) onu sola
    yaslıyordu. Aynı özgüllükle ezilir; Oyun sekmesindeki dil kartıyla aynı genişlikte, ortada. */
-#settingsOv .set-pane[data-pane="look"] .set-two { grid-template-columns: 1fr; width: min(580px, 100%); }
+#settingsOv .set-pane[data-pane="look"] .set-two { grid-template-columns: 1fr; width: 100%; }   /* dil kartı 2026-12-02'den beri tam genişlik */
 
 /* Koleksiyon: Modlar + Müzik yok */
 .col-cat[data-cat="modes"], .col-cat[data-cat="music"] { display: none !important; }
