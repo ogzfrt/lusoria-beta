@@ -58,6 +58,12 @@
     }).catch(() => {});
   }
 
+  /* bağlantı hatası: nedeni görünsün diye kısa hata kodu (Firebase yüklenmediyse 'sdk') */
+  function offlineMsg(e) {
+    const code = B.backend.kind === 'offline' ? 'sdk' : String((e && (e.code || e.name || e.message)) || '?').slice(0, 40);
+    return `${B.t('nickOffline')} (${code})`;
+  }
+
   function showNickWindow() {
     const ov = document.createElement('div');
     ov.id = 'betaNickOv';
@@ -79,7 +85,7 @@
           localStorage.setItem('betaUpdatedAt', String(d.updatedAt || Date.now()));
           sessionStorage.setItem('betaReloaded', '1');
           location.reload();
-        }).catch(() => { done(); err(B.t('nickOffline')); });
+        }).catch((e) => { done(); err(offlineMsg(e)); });
       } else {
         const now = Date.now();
         B.backend.createPlayer(key, { nick, createdAt: now, updatedAt: now, version: B.version, build: B.build, meta: meta() }).then((made) => {
@@ -90,7 +96,7 @@
           localStorage.setItem('betaNick', nick);
           ov.remove();
           B.hook('loggedIn', { nick });
-        }).catch(() => { done(); err(B.t('nickOffline')); });
+        }).catch((e) => { done(); err(offlineMsg(e)); });
       }
     }
     const draw = () => {

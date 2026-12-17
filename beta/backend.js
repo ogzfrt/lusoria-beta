@@ -14,7 +14,10 @@
   function firebaseBackend(cfg) {
     firebase.initializeApp(cfg);
     const db = firebase.firestore();
-    const ready = firebase.auth().signInAnonymously().then(() => {});
+    /* iPhone Safari (Gizli sekme, çerez engeli): giriş, tarayıcı depolamasına yazamayınca düşer → depolamasız (oturumluk) yeniden dene */
+    const auth = firebase.auth();
+    const ready = auth.signInAnonymously().catch(() => auth.setPersistence(firebase.auth.Auth.Persistence.NONE)
+      .then(() => auth.signInAnonymously())).then(() => {});
     const P = (k) => db.collection('players').doc(k);
     return { kind: 'firebase', ready: () => ready,
       getPlayer: (k) => ready.then(() => P(k).get()).then((d) => (d.exists ? d.data() : null)),
