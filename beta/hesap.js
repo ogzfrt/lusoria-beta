@@ -2,7 +2,7 @@
    Eşitlenen = İLERLEME anahtarları (cihaz ayarları — dil, tema, ses — cihazda kalır).
    Kural: bulut ile cihaz karşılaştırılır, updatedAt'i YENİ olan kazanır. */
 (function (B) {
-  const SYNC_KEYS = ['okeySave', 'okeyDiscovered', 'okeyOwnedEver', 'okeyHintsSeen', 'okeyModes', 'okeyFinals', 'okeyStats', 'okeyTutDone'];
+  const SYNC_KEYS = ['okeySave', 'okeyDiscovered', 'okeyOwnedEver', 'okeyHintsSeen', 'okeyModes', 'okeyFinals', 'okeyStats', 'okeyTutDone', 'okeyTut'];
   const NICK_RE = /^[\p{L}\p{N}_]{3,16}$/u;
   /* anahtar: büyük/küçük harf duyarsız; I/ı/İ/i AYNI sayılır ("ALI" = "Ali" = "Alı") —
      Türkçe küçültme "ALI"yı "alı", İngilizce küçültme "ali" yapıyordu */
