@@ -693,7 +693,8 @@
       /* denetim3 #8 — kural ihlali balonu (1-2 kelime) */
       nopeMix: 'Çift ile karışmaz', nopeInvalid: 'Geçersiz', nopeFit: 'Uymuyor', nopeMax: (n) => `En fazla ${n}`,
       nopePairExt: 'Çift işlenmez', nopeJokerTile: 'Joker taş', nopeSewn: 'Dikili', nopeNoDiscard: 'Atılamaz',
-      nopeNotInPer: "Per'de olmaz", nopeMax3: 'En fazla 3',
+      nopeNotInPer: "Per'de olmaz", nopeMax3: 'En fazla 3', nopePick: 'Önce taşları seç',
+      rotTitle: 'TELEFONU YAN ÇEVİR', rotBody: 'LUSORIA <b>yatay ekranda</b> oynanır.<br>Ekran dönmüyorsa telefonunun <b>dönüş kilidini</b> kapat.', rotSkip: 'Böyle devam et',
       /* Grup J — son turda gereksiz discard yok */
       btnFinishWon: 'Raundu Bitir →', btnFinishLost: 'Raundu Bitir →',
       autoLoss: 'Hedefe ulaşmanın yolu kalmadı — raund kapanıyor…',
@@ -1840,7 +1841,8 @@
       discardMax: (n) => `You can discard at most ${n} tiles per turn.`,
       nopeMix: 'No mixing', nopeInvalid: 'Invalid', nopeFit: "Doesn't fit", nopeMax: (n) => `Max ${n}`,
       nopePairExt: "Pairs can't extend", nopeJokerTile: 'Joker tile', nopeSewn: 'Sewn', nopeNoDiscard: "Can't discard",
-      nopeNotInPer: 'Not in Set', nopeMax3: 'Max 3',
+      nopeNotInPer: 'Not in Set', nopeMax3: 'Max 3', nopePick: 'Pick the tiles first',
+      rotTitle: 'TURN YOUR PHONE SIDEWAYS', rotBody: 'LUSORIA is played in <b>landscape</b>.<br>If the screen does not turn, switch off your <b>rotation lock</b>.', rotSkip: 'Continue like this',
       btnFinishWon: 'Finish Round →', btnFinishLost: 'Finish Round →',
       autoLoss: 'No way left to reach the target — closing the round…',
       okeySwapBtn: 'Take the Okey',
