@@ -7640,7 +7640,7 @@
   const seqLabel = (tr, ops) => {
     const sgn = (v) => (v < 0 ? '−' : '+') + Math.abs(v);
     const d = ops.find((o) => o.k === 'd');
-    if (d) { const pm = String(tr.text || '').match(/-%(\d+)/); return { kind: 'boss', label: pm ? `−%${pm[1]}` : sgn(d.v) }; }
+    if (d) { const pm = String(tr.text || '').match(/-%(\d+)/); return { kind: 'boss', label: pm ? (T.lang === 'en' ? `−${pm[1]}%` : `−%${pm[1]}`) : sgn(d.v) }; }
     const parts = [];
     let kind = '';
     for (const o of ops) {
