@@ -38,7 +38,7 @@ html.beta-pretut #btnQuit     { top: 607px; }
   font-family: var(--gm-font); font-size: 28px; color: var(--gm-light); background: rgba(0,0,0,.35);
   border: 3px solid var(--gm-light); border-radius: 10px; outline: none; text-align: center; }
 .beta-in:focus { border-color: var(--gm-turn-on); }
-.beta-err { min-height: 26px; font-size: 20px; color: #ff8a7a; }
+.beta-err { min-height: 26px; font-size: 18px; color: #ff8a7a; }
 .beta-link { margin-top: 18px; background: none; border: 0; color: var(--gm-light); text-decoration: underline;
   font-family: var(--gm-font); font-size: 20px; cursor: pointer; opacity: .85; }
 .beta-notice { margin-top: 16px; font-size: 16px; opacity: .6; line-height: 1.35; }
