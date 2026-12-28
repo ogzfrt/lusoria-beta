@@ -35,13 +35,13 @@
   var buildUrl = "Build";
   var config = {
     arguments: [],
-    dataUrl: buildUrl + "/571dbebc7e95c4ed7597bf78ed058f90.data.unityweb",
+    dataUrl: buildUrl + "/ed54ad6433a50b461f949151486eecd2.data.unityweb",
     frameworkUrl: buildUrl + "/043ad106f2d2aa506e6d273fc624d7f6.framework.js.unityweb",
-    codeUrl: buildUrl + "/cf2e35192b73c7e8fa52f9f64ea03f36.wasm.unityweb",
+    codeUrl: buildUrl + "/dd3e55c3f507959c6b0cd9d0dedc8991.wasm.unityweb",
     streamingAssetsUrl: "StreamingAssets",
     companyName: "Lusoria",
     productName: "Lusoria Beta",
-    productVersion: "0.01+web7",
+    productVersion: "0.01+web8",
     showBanner: ilet,
   };
   /* kayıt, ayar ve ilerleme dosyaları her yazışta tarayıcının kalıcı deposuna işlenir (yoksa sekme kapanınca kaybolur) */
@@ -49,7 +49,7 @@
   /* telefonda ekran yoğunluğu 3'e kadar çıkar; 2 ile sınırlanır (çizim alanı yarıdan aza iner, piksel sanatta fark görünmez) */
   if (mobil) config.devicePixelRatio = Math.min(window.devicePixelRatio || 1, 2);
   var s = document.createElement("script");
-  s.src = buildUrl + "/6f2b8fc41c373a9e730af3d094b77df0.loader.js";
+  s.src = buildUrl + "/78b43bcb8e1d0f6c06af5fa15e45313d.loader.js";
   s.onload = function () {
     createUnityInstance(canvas, config, function (p) { document.querySelector("#yuk i").style.width = Math.round(100 * p) + "%"; })
       .then(function (inst) { window.lusoria = inst; document.querySelector("#yuk").style.display = "none"; canvas.focus(); })
